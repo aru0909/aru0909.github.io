@@ -80,6 +80,11 @@ experience:
     desc: "Web Frontend Study & Project"
     now: true
   - period: fall
+    date: "2026.09 – 2026.11"
+    title: "SW 교육기부단"
+    org: "코드클럽 한국위원회"
+    desc: "초등학생 대상 코딩 교육 보조 강사"
+  - period: fall
     date: "2026.10 –"
     title: "HSPACE x RAS LAB 1기 · Model R&D Team"
     org: "HSPACE"
@@ -109,10 +114,6 @@ experience:
     date: "2026.12 –"
     title: "RISC-V PMP Misconfiguration Detection Research"
     org: "Ewha Womans University"
-  - period: fall
-    date: "2026"
-    title: "SW 봉사단"
-    desc: "초등학생 대상 코딩 교육 보조 강사"
 
 # 03 Clubs & Societies
 clubs:
