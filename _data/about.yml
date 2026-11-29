@@ -62,10 +62,11 @@ experience:
     title: "Sprint Camp"
     org: "Project Lead"
     desc: "웹 보안 입문자용 실습 플랫폼 기획"
-    # link: "https://..."     # 플랫폼 주소가 생기면 앞의 #을 지우고 주소를 넣으세요
+    link: "https://firstsec-security-lab.vercel.app/"
+    link_label: "FirstSec Security Lab"
   - period: summer
     date: "2026.07 –"
-    title: "Cyber Guardians Security Camp Mentor"
+    title: "사이버 가디언즈 보안 캠프 보조 강사"
     org: "KISIA"
   - period: fall
     date: "2026.09 –"
@@ -102,14 +103,14 @@ experience:
     desc: "1st of 269 teams"
     award: "1st Place"
     link: "/posts/2026/11/n0v4ctf-2026-review/"
-    link_label: "후기 보기"
+    link_label: "후기"
   - period: fall
     date: "2026.11"
     title: "OWASP Korea Day 2026 · Volunteer Staff"
     org: "OWASP Seoul Chapter"
     desc: "Event operation & Team N1TRO booth"
     link: "/posts/2026/11/owasp-korea-day-2026/"
-    link_label: "후기 보기"
+    link_label: "후기"
   - period: fall
     date: "2026.12 –"
     title: "RISC-V PMP Misconfiguration Detection Research"
