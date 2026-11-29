@@ -1,6 +1,6 @@
 ---
 title: "[LLM 실습] 토큰 하나가 문장이 되기까지 — NumPy로 GPT-2를 구현하며 확인한 것들"
-date: 2026-11-30 01:30:00 +0900
+date: 2026-11-30 01:20:00 +0900
 categories: [tech]
 tags: [LLM, GPT-2, NumPy, Transformer, 나이츠프론티어]
 image: /assets/img/gpt2-numpy/attention-map.png

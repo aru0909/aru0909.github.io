@@ -35,6 +35,8 @@ giscus:
 #  빌드 설정: GitHub Pages 기본 빌드에 맞춰 두었으므로 고치지 않아도 됩니다.
 # ─────────────────────────────────────────────
 permalink: /posts/:year/:month/:title/
+# 글 날짜가 빌드 시각보다 조금 늦어도 글이 빠지지 않도록 합니다.
+future: true
 markdown: kramdown
 highlighter: rouge
 kramdown:
