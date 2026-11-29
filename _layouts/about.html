@@ -70,7 +70,7 @@ layout: default
         <h3>{{ t.title }}{% if t.award %} <span class="tl-badge">{{ t.award }}</span>{% endif %}</h3>
         {% if t.org %}<p class="tl-org">{{ t.org }}</p>{% endif %}
         {% if t.desc %}<p class="tl-desc">{{ t.desc }}</p>{% endif %}
-        {% if t.link %}<p class="tl-link"><a href="{{ t.link }}" target="_blank" rel="noopener">{{ t.link_label | default: "Visit" }} ↗</a></p>{% endif %}
+        {% if t.link %}{% assign first = t.link | slice: 0, 1 %}<p class="tl-link">{% if first == "/" %}<a href="{{ t.link | relative_url }}">{{ t.link_label | default: "Visit" }} →</a>{% else %}<a href="{{ t.link }}" target="_blank" rel="noopener">{{ t.link_label | default: "Visit" }} ↗</a>{% endif %}</p>{% endif %}
       </li>
       {% endfor %}
     </ol>
