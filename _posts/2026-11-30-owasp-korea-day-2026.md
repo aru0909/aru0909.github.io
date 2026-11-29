@@ -1,5 +1,5 @@
 ---
-title: "[미션 #33] OWASP Korea Day 2026 참여 후기 | 참가자가 아닌 운영진으로 보낸 하루"
+title: "OWASP Korea Day 2026 참여 후기 | 참가자가 아닌 운영진으로 보낸 하루"
 date: 2026-11-30 00:00:00 +0900
 categories: [paper]
 tags: [OWASP, AI Security, N1TRO, Knights, Frontier Mission, 나이츠프론티어]
@@ -36,19 +36,15 @@ OWASP(Open Worldwide Application Security Project)는 애플리케이션 보안 
 
 ![컨퍼런스 오프닝 현장](/assets/img/owasp-korea-day-2026/opening.jpg)
 
-*컨퍼런스 오프닝 현장*
-
 ## 3. OWASP 운영진으로 참여하다
 
 행사 전후로 필요한 물품과 공간을 세팅하고, 행사 진행을 보조하거나 참가자분들의 질문에 응대하는 등의 업무를 맡았다.
 
 ![행사 자원봉사자 명단](/assets/img/owasp-korea-day-2026/volunteers.jpg)
 
-*행사 자원봉사자 명단*
 
 ![행사 운영 물품](/assets/img/owasp-korea-day-2026/supplies.jpg)
 
-*행사 운영 물품*
 
 오전에는 메인 세션이 진행되는 리젠시홀을 담당했다. 발표자분들이 정해진 시간 내에 발표를 마무리할 수 있도록 발표 종료 10분 전과 5분 전에 팻말을 들어 남은 시간을 안내하는 역할이었다.
 
@@ -60,13 +56,11 @@ OWASP(Open Worldwide Application Security Project)는 애플리케이션 보안 
 
 ## 4. 오전 세션에서 배운 것들
 
-최근 LLM의 내부 구조와 Prompt Injection, AI Security 등에 관심을 가지고 공부하고 있었기 때문에 AI와 보안이 연결되는 발표들이 더욱 흥미롭게 다가왔다.
+스텝을 하면서도 세션을 들을 수 있어서 좋은 경험이였는데, 몇개의 세션들이 기억에 남아서 조금 작성해보았다. 최근 LLM의 내부 구조와 Prompt Injection, AI Security 등에 관심을 가지고 공부하고 있었기 때문에 AI와 보안이 연결되는 발표들이 더욱 흥미롭게 다가왔다.
 
 그중에서도 LLM을 활용한 취약점 탐색 사례가 기억에 남았다.
 
 ![LLM을 활용한 Django 보안 이슈 발견 사례를 소개하는 발표 자료](/assets/img/owasp-korea-day-2026/llm-django.jpg)
-
-*LLM을 활용한 Django 보안 이슈 발견 사례를 소개하는 발표 자료*
 
 발표 자료에서는 LLM을 활용하여 Django에서 6건의 보안 이슈를 발견하고 2건의 CVE(CVE-2025-64458, CVE-2025-64460)를 발급받은 사례가 소개되었다. 약 5달러의 프롬프트 비용으로 2,418달러 규모의 취약점을 발견했다는 제목도 인상적이었다.
 
@@ -104,11 +98,10 @@ AI 에이전트 자체의 보안, 외부 도구 사용 시의 권한 관리, 가
 
 ![행사 커뮤니티 참여자 소개 화면](/assets/img/owasp-korea-day-2026/n1tro-credits.jpg)
 
-*행사 커뮤니티 참여자 소개 화면*
 
 부스를 운영하면서 오히려 내가 더 많이 배우고 간 것 같다. ㅎㅎ
 
-## 6. Knights 분들과의 만남
+## 6. Knights Frontier 분들과의 만남
 
 부스 운영 중에는 컨퍼런스에 참여한 Knights 분들과도 만날 수 있었다!
 
@@ -121,8 +114,6 @@ AI 에이전트 자체의 보안, 외부 도구 사용 시의 권한 관리, 가
 ## 7. 행사 이후 운영진 뒤풀이
 
 ![행사 종료 후 운영진 뒤풀이](/assets/img/owasp-korea-day-2026/afterparty.jpg)
-
-*행사 종료 후 운영진 뒤풀이*
 
 행사가 모두 마무리된 이후에는 운영진 뒤풀이에도 참여했다.
 
