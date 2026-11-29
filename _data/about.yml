@@ -130,6 +130,10 @@ clubs:
     role: "Model R&D Team"
     org: "HSPACE"
     date: "2026.10 –"
+  - name: "HSPACE Knights Frontier"
+    role: "3기"
+    org: "HSPACE"
+    date: "2026.11 –"
 
 # 04 Projects
 projects:
