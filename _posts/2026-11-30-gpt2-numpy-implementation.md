@@ -754,7 +754,7 @@ $$L_{DPO}=-\log\sigma(m),\qquad \sigma(m)=\frac{1}{1+e^{-m}}$$
 
 ### 실습 기록
 
-- [실습 Colab](https://colab.research.google.com/drive/1IUPJPFg54Zkf20GZprjWA0rTyb7imPyF?usp=sharing)
+- [실습 Colab](https://colab.research.google.com/drive/1IUPJPFg54Zkf20GZprjWA0rTyb7imPyF#scrollTo=final-execution-verification)
 - 모델: `openai-community/gpt2`, revision `607a30d783dfa663caf39e06633721c8d4cfcd7e`.
 - NumPy 2.4.6 / tiktoken 0.14.0 / torch 2.14.1+cpu / transformers 5.22.1 / matplotlib 3.10.0. (노트북 저장 출력 기준)
 ### 구조와 학습 목표를 확인할 자료
