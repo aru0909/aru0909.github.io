@@ -4,6 +4,7 @@ date: 2026-12-03 22:50:00 +0900
 categories: [paper]
 tags: [DEFCON, AI Security, Bug Bounty, LLM, Prompt Injection, 나이츠프론티어]
 image: /assets/img/defcon33-ai-bug-bounty/02-ai-system.png
+compact_img: true
 ---
 
 > HSPACE Knights Frontier Mission #21 — 해외 컨퍼런스 영상 리뷰

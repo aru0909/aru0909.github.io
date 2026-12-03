@@ -13,7 +13,7 @@ layout: default
   </header>
 
   <div class="post-body">
-    <div class="prose" id="post-content">
+    <div class="prose{% if page.compact_img %} compact-img{% endif %}" id="post-content">
       {% if page.title_in_body %}
         {% assign body_title = content | split: '</h1>' | first | append: '</h1>' %}
         {{ content | remove_first: body_title }}
