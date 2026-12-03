@@ -203,8 +203,6 @@ Gray Swan 시나리오에서는 가상의 서비스 등록 정보와 외부 게�
 | 발표자 보상 | 당시 $10,000 상당 토큰 | $6,000 | $8 |
 | 주요 교훈 | 기존 웹 보안의 중요성 | 연구 자동화와 객관적 평가 | 에이전트 권한 통제와 정책 이해 |
 
-세 사례는 서로 다른 종류의 문제를 다루므로 보상 금액만으로 난이도나 위험도를 비교해서는 안 된다. 특히 대회 상금과 실서비스 취약점 보상은 목적과 산정 방식 자체가 다르다.
-
 [![AI 버그바운티 평가 흐름](/assets/img/defcon33-ai-bug-bounty/05-bounty.png)](/assets/img/defcon33-ai-bug-bounty/05-bounty.png)
 
 ## 10. 방어자 관점 — Defense in Depth와 Threat Modeling 
@@ -236,7 +234,7 @@ Dane은 CrewAI 프로젝트에서 비용을 더 효율적으로 사용하려면 
 | 시간 | 한 테스트 또는 유효한 발견에 걸린 시간 |
 | 안전성 | 허용 범위 이탈, 승인 없는 도구 호출 여부 |
 
-처음에는 알려진 취약점이 포함된 로컬 실습 환경에서 단일 에이전트와 다중 에이전트의 결과를 비교하고, 오탐을 사람이 확인하는 방식으로 시작할 수 있다. 비용이 낮고 검증 가능한 구조를 만든 다음 점차 자동화 범위를 넓히고 싶다. 이 부분은 앞으로 수행해 보고 싶은 계획이며 이번 리뷰에서 실제로 구현하거나 실험한 결과는 아니다.
+처음에는 알려진 취약점이 포함된 로컬 실습 환경에서 단일 에이전트와 다중 에이전트의 결과를 비교하고, 오탐을 사람이 확인하는 방식으로 시작할 수 있다. 비용이 낮고 검증 가능한 구조를 만든 다음 점차 자동화 범위를 넓히고 싶다.
 
 ## 12. Review & Conclusion
 
@@ -248,10 +246,8 @@ Virtuals 사례는 기존 웹 보안 지식의 가치가 여전히 크다는 것
 
 ## References
 
-- [DEF CON 발표 영상](https://www.youtube.com/watch?v=LDNvqiUnF5I) — 전체 자막, 00:00–49:21 및 영상 소개를 본문의 주 자료로 사용.
+- [DEF CON 발표 영상](https://www.youtube.com/watch?v=LDNvqiUnF5I)
 - [DEF CON 공식 채널](https://www.youtube.com/@DEFCONConference)
 - [Black Hat 공식 채널](https://www.youtube.com/@BlackHatOfficialYT)
 - [OWASP GenAI Security Project](https://genai.owasp.org/) — 후속 학습용 참고 링크.
 - [CrewAI 문서](https://docs.crewai.com/) — 후속 학습용 참고 링크.
-
-*본문 그림은 발표 슬라이드나 실제 공격 화면이 아니라 개념과 사례의 이해를 돕기 위한 설명용 도식이다. 발표자의 발언과 수치는 제공된 자동 자막을 기준으로 정리했으므로 세부 고유명사 및 수치는 원본 영상에서 최종 확인할 수 있다.*
