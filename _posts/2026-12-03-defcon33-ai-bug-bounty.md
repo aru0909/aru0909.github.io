@@ -7,8 +7,6 @@ image: /assets/img/defcon33-ai-bug-bounty/02-ai-system.png
 ---
 
 > HSPACE Knights Frontier Mission #21 — 해외 컨퍼런스 영상 리뷰
->
-> 이 글은 발표의 공개 소개와 행사 프로그램을 바탕으로 작성한 리뷰 초안이며, 세부 기술 설명은 OWASP 등 별도의 자료를 참고해 확장하였다. 영상의 구체적인 발언이나 시연은 전체 시청 후 확인할 예정이다.
 
 ## 0. Introduction
 
@@ -35,13 +33,12 @@ DEF CON은 해커와 보안 연구자들이 취약점 연구, 실습, CTF 등을
 - [영상 원본](https://www.youtube.com/watch?v=LDNvqiUnF5I)
 - [공식 행사 일정](https://bugbountyvillage.beehiiv.com/p/bug-bounty-village-at-def-con-33-schedule-of-events)
 
-공개 영상 소개에서 확인할 수 있는 핵심 주제는 실제 AI 시스템에서 발생하는 보안 문제와 이를 다루는 버그바운티 프로그램의 변화이다. 아래에서는 이 주제를 이해하기 위해 관련 보안 개념을 별도로 확장하여 정리한다. 아래 그림은 발표 슬라이드가 아니라 이해를 돕기 위해 재구성한 도식이다.
-
+공개 영상 소개에서 확인할 수 있는 핵심 주제는 실제 AI 시스템에서 발생하는 보안 문제와 이를 다루는 버그바운티 프로그램의 변화이다.
 ## 3. AI Security와 AI Safety
 
 [![AI Security와 AI Safety](/assets/img/defcon33-ai-bug-bounty/01-security-safety.png)](/assets/img/defcon33-ai-bug-bounty/01-security-safety.png)
 
-*그림 1. AI Security와 AI Safety (이해를 돕기 위해 재구성한 도식)*
+*그림 1. AI Security와 AI Safety
 
 AI Security는 비인가 접근이나 공격으로부터 AI 시스템의 데이터, 권한, 동작을 보호하는 데 초점을 맞춘다. AI Safety는 시스템의 동작으로 인해 사용자나 사회에 피해가 발생하지 않도록 하는 문제를 다룬다. 둘은 서로 겹칠 수 있다. 예를 들어 외부 공격으로 AI의 판단이 조작되어 사용자에게 피해가 발생한다면 두 영역 모두 고려해야 한다.
 
@@ -51,7 +48,7 @@ AI Security는 비인가 접근이나 공격으로부터 AI 시스템의 데이�
 
 [![AI 시스템 구조](/assets/img/defcon33-ai-bug-bounty/02-ai-system.png)](/assets/img/defcon33-ai-bug-bounty/02-ai-system.png)
 
-*그림 2. AI 시스템 구조 (이해를 돕기 위해 재구성한 도식)*
+*그림 2. AI 시스템 구조
 
 LLM은 입력을 바탕으로 출력을 생성하는 모델이다. 반면 실제 AI 애플리케이션은 인증 서버, 데이터베이스, 검색 시스템, 외부 API, 에이전트 실행기 등 여러 요소를 연결한다. RAG는 외부 자료를 검색해 모델의 문맥에 넣는 구조이고, Tool Calling은 모델의 판단에 따라 외부 기능을 호출할 수 있도록 구성하는 방식이다.
 
@@ -63,7 +60,7 @@ LLM은 입력을 바탕으로 출력을 생성하는 모델이다. 반면 실제
 
 [![간접 프롬프트 인젝션과 방어](/assets/img/defcon33-ai-bug-bounty/03-prompt-injection.png)](/assets/img/defcon33-ai-bug-bounty/03-prompt-injection.png)
 
-*그림 3. 간접 프롬프트 인젝션과 방어 (이해를 돕기 위해 재구성한 도식)*
+*그림 3. 간접 프롬프트 인젝션과 방어
 
 Prompt Injection은 모델이 처리하는 입력이 원래 의도한 작업이나 정책을 벗어나도록 영향을 주는 문제이다. 사용자가 직접 입력을 제공하는 경우와 달리, 간접 프롬프트 인젝션은 AI가 읽는 웹페이지나 이메일, 문서 같은 외부 데이터에서 발생할 수 있다.
 
@@ -73,7 +70,7 @@ Prompt Injection은 모델이 처리하는 입력이 원래 의도한 작업이�
 
 [![Credential 유출과 방어](/assets/img/defcon33-ai-bug-bounty/04-secrets.png)](/assets/img/defcon33-ai-bug-bounty/04-secrets.png)
 
-*그림 4. Credential 유출과 방어 (이해를 돕기 위해 재구성한 도식)*
+*그림 4. Credential 유출과 방어
 
 AI 서비스는 다양한 외부 API를 사용하기 때문에 API Key, 토큰, 개인정보 등 민감한 데이터에 접근할 수 있다. 이런 값이 프롬프트나 검색 문서, 로그에 포함되면 의도하지 않은 출력이나 기록을 통해 노출될 수 있다.
 
@@ -95,7 +92,7 @@ AI 서비스에도 Broken Access Control, 입력 검증 부족, 민감정보 노
 
 [![AI 버그바운티 평가 흐름](/assets/img/defcon33-ai-bug-bounty/05-bounty.png)](/assets/img/defcon33-ai-bug-bounty/05-bounty.png)
 
-*그림 5. AI 버그바운티 평가 흐름 (이해를 돕기 위해 재구성한 도식)*
+*그림 5. AI 버그바운티 평가 흐름
 
 버그바운티는 허용된 범위 내에서 연구자가 취약점을 찾아 보고하고, 프로그램의 기준에 따라 보상을 받을 수 있는 제도이다. AI 시스템에서는 같은 요청에도 결과가 달라질 수 있으므로 발견한 현상을 재현하고 실제 영향을 설명하는 과정이 중요하다.
 
